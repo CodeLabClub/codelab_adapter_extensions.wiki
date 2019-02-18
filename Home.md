@@ -1,7 +1,15 @@
 Welcome to the codelab_adapter_extensions wiki!
 
 # 第三方模块
+默认打包进codelab-adapter的第三方库，至少要满足通用性。
+
+目前已经内置的第三方库包括:
+
 *  chardet==3.0.4
 *  pyserial==3.4
 *  pyzmq==17.0.0
 *  requests==2.21.0
+
+### 开发者希望内置的库
+*  numpy(将使软件体积增大13MB)
+
