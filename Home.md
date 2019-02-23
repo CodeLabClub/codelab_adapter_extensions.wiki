@@ -9,6 +9,7 @@ Welcome to the codelab_adapter_extensions wiki!
 *  pyserial==3.4
 *  pyzmq==17.0.0
 *  requests==2.21.0
+*  [mpfshell-lite](https://github.com/junhuanchen/mpfshell-lite) == 0.8.1
 
 ### 开发者希望内置的库
 *  numpy(将使软件体积增大13MB)
