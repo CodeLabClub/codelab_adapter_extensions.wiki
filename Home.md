@@ -15,7 +15,7 @@ Welcome to the codelab_adapter_extensions wiki!
   *  websocket-client==0.54.0
   
 ### 平台相关的内置库
-*  raspberrpi:
+* raspberrpi:
   *  [gpiozero==1.5.0](https://github.com/RPi-Distro/python-gpiozero)
 
 ### 开发者希望内置的库
