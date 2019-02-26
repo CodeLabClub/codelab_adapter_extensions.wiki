@@ -7,7 +7,6 @@ Welcome to the codelab_adapter_extensions wiki!
 
 * aiohttp==1.3.1
 * guizero==0.5.3
-  *  Pillow==5.4.1
 * chardet==3.0.4
 * pyserial==3.4
 * pyzmq==17.0.0
