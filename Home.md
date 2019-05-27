@@ -13,6 +13,8 @@ Welcome to the codelab_adapter_extensions wiki!
 * requests==2.21.0
 * [mpfshell-lite](https://github.com/junhuanchen/mpfshell-lite) == 0.8.1
   *  websocket-client==0.54.0
+* tenacity==5.0.4
+* pygatt==4.0.3
 * pymata-aio==2.30
 
 ### 平台相关的内置库
