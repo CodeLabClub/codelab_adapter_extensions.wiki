@@ -5,7 +5,7 @@
 {"jsonrpc":"2.0","method":"discover","params":{"filters":[{"services":[61445]}]},"id":0}
 ```
 
-Scratch Link不断回复:
+Scratch Link回复:`{"id":0,jsonrpc":"2.0","result":null}`, 之后不断回复:
 
 ```json
 {"params":{"name":"BBC micro:bit [gazat]","rssi":-32,"peripheralId":"89FC6234-54E4-4E68-8EE0-C947ECF9A292"},"method":"didDiscoverPeripheral","jsonrpc":"2.0"}
