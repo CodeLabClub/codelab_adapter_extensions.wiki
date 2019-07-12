@@ -43,7 +43,7 @@ Scratch Link回复:
 {"params":{"encoding":"base64","message":"\/8oCygAAAAAAAAAAAAAAAAAAAAA="},"method":"characteristicDidChange","jsonrpc":"2.0"}
 ```
 
-### 现实💗
+### 显示💗
 前端发送
 ```json
 {"jsonrpc":"2.0","method":"write","params":{"serviceId":61445,"characteristicId":"5261da02-fa7e-42ab-850b-7c80220097cc","message":"ggoVEQoE","encoding":"base64","withResponse":true},"id":3}
