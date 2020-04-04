@@ -22,6 +22,7 @@ Welcome to the codelab_adapter_extensions wiki!
 * paho-mqtt
 * itchat==1.3.10
 * pymata-express==1.10
+* msgpack-python
 
 ### 平台相关的内置库
 * raspberrpi
