@@ -16,7 +16,6 @@ Welcome to the codelab_adapter_extensions wiki!
 * networkzero==1.0b1
 * tenacity==5.0.4
 * pygatt==4.0.3(暂时移除，安装很慢)
-* pymata-aio==2.30
 * codelab_adapter_client==1.1.0
 * bottle
 * paho-mqtt
