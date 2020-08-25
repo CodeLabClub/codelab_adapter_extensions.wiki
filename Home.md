@@ -1,7 +1,7 @@
 Welcome to the codelab_adapter_extensions wiki!
 
-# 第三方模块([CodeLab Adapter 3.0.0](https://adapterv2.codelab.club/user_guide/install/))
-默认打包进codelab-adapter的第三方库，至少要满足通用性。开发者可以在[自定义extension](https://adapter.codelab.club/dev_guide/helloworld/#_3)中使用它们
+# 第三方模块([CodeLab Adapter v3](https://adapterv2.codelab.club/user_guide/install/))
+默认打包进codelab-adapter(精简版)的第三方库，至少要满足通用性。开发者可以在[自定义extension](https://adapter.codelab.club/dev_guide/helloworld/#_3)中使用它们
 
 目前已经内置的第三方库包括:
 
