@@ -1,0 +1,10 @@
+*  codelab-adapter-client==1.8.1
+  *  pyzmq==19.0.1
+  *  uflash==1.3.0
+*  jupyterlab==2.2.0
+  *  tornado==6.0.4
+  *  ipython==7.16.1
+*  numpy==1.17.0
+*  opencv-contrib-python==4.3.0.36
+*  Pygments==2.6.1
+*  requests==2.22.0
